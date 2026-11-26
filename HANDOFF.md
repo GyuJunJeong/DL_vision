@@ -27,8 +27,8 @@ Install the Claude Code tips repo (https://github.com/ykdojo/claude-code-tips), 
 - `scripts/setup.sh` (Tip 45) was **not** run on purpose. It edits `~/.claude/settings.json` and shell config, and it also disables commit attribution and auto-updates. Ask the user before running it.
 
 ## Next Steps
-0. Once GitHub access is fixed, push: `git push -u origin claude/install-claude-code-tips-c7zoaf`.
-1. Ask the user whether to commit a project-level `.claude/settings.json` so the plugin loads in every cloud or phone session:
+0. ✅ GitHub access is fixed and the branch is pushed.
+1. ✅ Committed a project-level `.claude/settings.json` so the plugin should load in every cloud or phone session:
    ```json
    {
      "extraKnownMarketplaces": {
